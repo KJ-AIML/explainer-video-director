@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="explainer-video-director pixel clapperboard emblem">
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="#111318" stroke="#30363d" stroke-width="2.5"/>
+  <!-- Pixel viewfinder corners -->
+  <path d="M22 34 V22 H34 M94 22 H106 V34 M22 94 V106 H34 M94 106 H106 V94" fill="none" stroke="#30363d" stroke-width="3" stroke-linecap="square"/>
+  <!-- Pixel clapperboard top bar -->
+  <rect x="30" y="34" width="68" height="14" fill="#1c2128" stroke="#e6edf3" stroke-width="2"/>
+  <rect x="36" y="36" width="10" height="10" fill="#facc15"/>
+  <rect x="54" y="36" width="10" height="10" fill="#facc15"/>
+  <rect x="72" y="36" width="10" height="10" fill="#facc15"/>
+  <!-- Pixel clapperboard body -->
+  <rect x="30" y="48" width="68" height="46" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <!-- Pixel play triangle (stepped blocks) -->
+  <rect x="52" y="58" width="6" height="26" fill="#38bdf8"/>
+  <rect x="58" y="62" width="6" height="18" fill="#38bdf8"/>
+  <rect x="64" y="66" width="6" height="10" fill="#38bdf8"/>
+  <rect x="70" y="69" width="4" height="4" fill="#38bdf8"/>
+  <!-- Orange REC pixel -->
+  <rect x="82" y="56" width="8" height="8" fill="#fb923c"/>
+</svg>
